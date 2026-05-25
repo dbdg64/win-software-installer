@@ -2,8 +2,6 @@
 
 A Python GUI application for IT administrators to remotely install software on Windows 10/11 machines in a specific order with configurable time delays.
 
-![Dark Theme GUI](screenshot.png)
-
 ## Features
 
 - **Software List Management** — Add, remove, and reorder software items with checkbox enable/disable
