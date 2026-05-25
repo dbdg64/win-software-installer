@@ -1,0 +1,34 @@
+# Build outputs
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venvs/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config (local only)
+*.local.json
+
+# Screenshots
+screenshot.png
+
+# Obsidian vault config
+.obsidian/
+
+# Internal dev docs (not for distribution)
+FIXES.md
+UPGRADE.md

@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "name": "Google Chrome",
+      "url": "https://dl.google.com/chrome/install/ChromeSetup.exe",
+      "silent_flags": "/silent /install",
+      "category": "Browsers",
+      "description": "Fast, secure, and free web browser built for the modern web",
+      "author": "Google",
+      "check_path": "%ProgramFiles%\\Google\\Chrome\\Application\\chrome.exe",
+      "tags": ["browser", "google", "web", "chrome"]
+    },
+    {
+      "name": "Mozilla Firefox",
+      "url": "https://download.mozilla.org/?product=firefox-latest&os=win&lang=en-US",
+      "silent_flags": "/S",
+      "category": "Browsers",
+      "description": "Fast, privacy-focused web browser from Mozilla",
+      "author": "Mozilla",
+      "check_path": "%ProgramFiles%\\Mozilla Firefox\\firefox.exe",
+      "tags": ["browser", "mozilla", "firefox", "web", "privacy"]
+    },
+    {
+      "name": "Microsoft Edge",
+      "url": "https://go.microsoft.com/fwlink/?linkid=2108834&Channel=Stable&language=en",
+      "silent_flags": "/silent /install",
+      "category": "Browsers",
+      "description": "Chromium-based web browser from Microsoft",
+      "author": "Microsoft",
+      "check_path": "%ProgramFiles(x86)%\\Microsoft\\Edge\\Application\\msedge.exe",
+      "tags": ["browser", "microsoft", "edge", "web", "chromium"]
+    },
+    {
+      "name": "Brave Browser",
+      "url": "https://referrals.brave.com/latest/BraveBrowserSetup.exe",
+      "silent_flags": "/S",
+      "category": "Browsers",
+      "description": "Privacy-focused browser with built-in ad blocking",
+      "author": "Brave Software",
+      "check_path": "%ProgramFiles%\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+      "tags": ["browser", "brave", "privacy", "adblock", "web"]
+    },
+    {
+      "name": "Opera Browser",
+      "url": "https://net.geo.opera.com/opera/stable/windows",
+      "silent_flags": "/silent /nolaunch",
+      "category": "Browsers",
+      "description": "Fast and secure web browser with built-in VPN",
+      "author": "Opera",
+      "check_path": "%ProgramFiles%\\Opera\\launcher.exe",
+      "tags": ["browser", "opera", "web", "vpn"]
+    },
+    {
+      "name": "Vivaldi Browser",
+      "url": "https://downloads.vivaldi.com/stable/Vivaldi.6.5.3206.50.x64.exe",
+      "silent_flags": "/S",
+      "category": "Browsers",
+      "description": "Highly customizable web browser for power users",
+      "author": "Vivaldi Technologies",
+      "check_path": "%ProgramFiles%\\Vivaldi\\Application\\vivaldi.exe",
+      "tags": ["browser", "vivaldi", "web", "customizable"]
+    },
+    {
+      "name": "7-Zip",
+      "url": "https://www.7-zip.org/a/7z2409-x64.exe",
+      "silent_flags": "/S",
+      "category": "Utilities",
+      "description": "High-compression file archiver with strong encryption",
+      "author": "Igor Pavlov",
+      "check_path": "%ProgramFiles%\\7-Zip\\7z.exe",
+      "tags": ["utility", "archive", "compression", "zip", "encryption"]
+    },
+    {
+      "name": "WinRAR",
+      "url": "https://www.win-rar.com/fileadmin/winrar-versions/winrar-x64-624.exe",
+      "silent_flags": "/S",
+      "category": "Utilities",
+      "description": "Powerful archive manager for RAR and ZIP files",
+      "author": "RARLAB",
+      "check_path": "%ProgramFiles%\\WinRAR\\WinRAR.exe",
+      "tags": ["utility", "archive", "compression", "rar", "zip"]
+    },
+    {
+      "name": "Notepad++",
+      "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.7.5/npp.8.7.5.Installer.x64.exe",
+      "silent_flags": "/S",
+      "category": "Utilities",
+      "description": "Free source code editor and Notepad replacement",
+      "author": "Don Ho",
+      "check_path": "%ProgramFiles%\\Notepad++\\notepad++.exe",
+      "tags": ["utility", "editor", "text", "code", "notepad"]
+    },
+    {
+      "name": "Everything Search",
+      "url": "https://www.voidtools.com/Everything-1.4.1.1024.x64-Setup.exe",
+      "silent_flags": "/S",
+      "category": "Utilities",
+      "description": "Instant file search engine for Windows",
+      "author": "voidtools",
+      "check_path": "%ProgramFiles%\\Everything\\Everything.exe",
+      "tags": ["utility", "search", "files", "indexing"]
+    },
+    {
+      "name": "CCleaner",
+      "url": "https://download.ccleaner.com/ccsetup623.exe",
+      "silent_flags": "/S",
+      "category": "Utilities",
+      "description": "System optimization and cleaning tool",
+      "author": "Piriform",
+      "check_path": "%ProgramFiles%\\CCleaner\\CCleaner.exe",
+      "tags": ["utility", "cleaner", "optimization", "system"]
+    },
+    {
+      "name": "CPU-Z",
+      "url": "https://download.cpuid.com/cpu-z/cpu-z_2.10-en.exe",
+      "silent_flags": "/SILENT",
+      "category": "Utilities",
+      "description": "Free system information and monitoring tool",
+      "author": "CPUID",
+      "check_path": "%ProgramFiles%\\CPUID\\CPU-Z\\cpuz.exe",
+      "tags": ["utility", "hardware", "monitoring", "cpu", "system"]
+    },
+    {
+      "name": "Visual Studio Code",
+      "url": "https://update.code.visualstudio.com/latest/win32-x64-user/stable",
+      "silent_flags": "/verysilent /suppressmsgboxes /mergetasks=!runcode",
+      "category": "Development",
+      "description": "Free, lightweight code editor with rich extension ecosystem",
+      "author": "Microsoft",
+      "check_path": "%ProgramFiles%\\Microsoft VS Code\\Code.exe",
+      "tags": ["development", "editor", "code", "ide", "microsoft"]
+    },
+    {
+      "name": "Python 3.x",
+      "url": "https://www.python.org/ftp/python/3.12.3/python-3.12.3-amd64.exe",
+      "silent_flags": "/quiet InstallAllUsers=1 PrependPath=1",
+      "category": "Development",
+      "description": "Powerful programming language for general-purpose development",
+      "author": "Python Software Foundation",
+      "check_path": "%ProgramFiles%\\Python312\\python.exe",
+      "tags": ["development", "python", "language", "programming"]
+    },
+    {
+      "name": "Git for Windows",
+      "url": "https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.1/Git-2.47.1-64-bit.exe",
+      "silent_flags": "/VERYSILENT /NORESTART",
+      "category": "Development",
+      "description": "Distributed version control system for Windows",
+      "author": "Git for Windows maintainers",
+      "check_path": "%ProgramFiles%\\Git\\bin\\git.exe",
+      "tags": ["development", "git", "vcs", "version-control"]
+    },
+    {
+      "name": "Node.js",
+      "url": "https://nodejs.org/dist/v20.11.0/node-v20.11.0-x64.msi",
+      "silent_flags": "/quiet /qn /norestart",
+      "category": "Development",
+      "description": "JavaScript runtime built on Chrome's V8 engine",
+      "author": "OpenJS Foundation",
+      "check_path": "%ProgramFiles%\\nodejs\\node.exe",
+      "tags": ["development", "nodejs", "javascript", "runtime"]
+    },
+    {
+      "name": "Docker Desktop",
+      "url": "https://desktop.docker.com/win/stable/Docker%20Desktop%20Installer.exe",
+      "silent_flags": "/quiet",
+      "category": "Development",
+      "description": "Containerization platform for building and sharing applications",
+      "author": "Docker Inc.",
+      "check_path": "%ProgramFiles%\\Docker\\Docker\\resources\\bin\\docker.exe",
+      "tags": ["development", "docker", "containers", "devops"]
+    },
+    {
+      "name": "Postman",
+      "url": "https://dl.pstmn.io/download/latest/win64",
+      "silent_flags": "/S",
+      "category": "Development",
+      "description": "API development and testing platform",
+      "author": "Postman Inc.",
+      "check_path": "%LocalAppData%\\Postman\\Postman.exe",
+      "tags": ["development", "api", "testing", "rest"]
+    },
+    {
+      "name": "VLC Media Player",
+      "url": "https://get.videolan.org/vlc/3.0.21/win64/vlc-3.0.21-win64.exe",
+      "silent_flags": "/S",
+      "category": "Media",
+      "description": "Versatile media player supporting virtually all formats",
+      "author": "VideoLAN",
+      "check_path": "%ProgramFiles%\\VideoLAN\\VLC\\vlc.exe",
+      "tags": ["media", "video", "player", "vlc", "multimedia"]
+    },
+    {
+      "name": "GIMP",
+      "url": "https://download.gimp.org/gimp/v2.10/windows/gimp-2.10.36-setup.exe",
+      "silent_flags": "/S",
+      "category": "Media",
+      "description": "Free and open-source image editor",
+      "author": "GIMP Team",
+      "check_path": "%ProgramFiles%\\GIMP 2\\bin\\gimp-2.10.exe",
+      "tags": ["media", "image", "editor", "photo", "graphics"]
+    },
+    {
+      "name": "OBS Studio",
+      "url": "https://cdn-fastly.obsproject.com/downloads/OBS-Studio-30.2.0-Full-Installer-x64.exe",
+      "silent_flags": "/S",
+      "category": "Media",
+      "description": "Free and open-source software for video recording and live streaming",
+      "author": "OBS Project",
+      "check_path": "%ProgramFiles%\\obs-studio\\bin\\64bit\\obs64.exe",
+      "tags": ["media", "streaming", "recording", "video", "obs"]
+    },
+    {
+      "name": "Audacity",
+      "url": "https://github.com/audacity/audacity/releases/download/Audacity-3.5.1/audacity-win-3.5.1-64bit.exe",
+      "silent_flags": "/S",
+      "category": "Media",
+      "description": "Free, open-source audio editing software",
+      "author": "Audacity Team",
+      "check_path": "%ProgramFiles%\\Audacity\\Audacity.exe",
+      "tags": ["media", "audio", "editor", "recording", "music"]
+    },
+    {
+      "name": "Paint.NET",
+      "url": "https://github.com/paintdotnet/release/releases/download/v5.0.13/paint.net.5.0.13.install.x64.exe",
+      "silent_flags": "/quiet",
+      "category": "Media",
+      "description": "Free image and photo editing software for Windows",
+      "author": "dotPDN LLC",
+      "check_path": "%ProgramFiles%\\paint.net\\PaintDotNet.exe",
+      "tags": ["media", "image", "editor", "photo", "graphics"]
+    },
+    {
+      "name": "K-Lite Codec Pack",
+      "url": "https://files3.codecguide.com/K-Lite_Codec_Pack_1825_Mega.exe",
+      "silent_flags": "/S",
+      "category": "Media",
+      "description": "Comprehensive collection of codecs for media playback",
+      "author": "Codec Guide",
+      "check_path": "%ProgramFiles%\\K-Lite Codec Pack\\Tools\\CodecTweakTool.exe",
+      "tags": ["media", "codec", "video", "audio", "playback"]
+    },
+    {
+      "name": "Microsoft Teams",
+      "url": "https://go.microsoft.com/fwlink/?linkid=2241235&clcid=0x409",
+      "silent_flags": "/quiet",
+      "category": "Communication",
+      "description": "Unified communication and collaboration platform",
+      "author": "Microsoft",
+      "check_path": "%LocalAppData%\\Microsoft\\Teams\\current\\Teams.exe",
+      "tags": ["communication", "teams", "microsoft", "collaboration"]
+    },
+    {
+      "name": "Zoom",
+      "url": "https://zoom.us/client/latest/ZoomInstaller.exe",
+      "silent_flags": "/quiet",
+      "category": "Communication",
+      "description": "Video conferencing and collaboration platform",
+      "author": "Zoom Video Communications",
+      "check_path": "%AppData%\\Zoom\\bin\\Zoom.exe",
+      "tags": ["communication", "zoom", "video", "conferencing"]
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.com/api/download?platform=win",
+      "silent_flags": "/S",
+      "category": "Communication",
+      "description": "Voice, video, and text communication platform for communities",
+      "author": "Discord Inc.",
+      "check_path": "%LocalAppData%\\Discord\\Update.exe",
+      "tags": ["communication", "discord", "voice", "chat", "gaming"]
+    },
+    {
+      "name": "Slack",
+      "url": "https://slack.com/downloads/windows",
+      "silent_flags": "/S",
+      "category": "Communication",
+      "description": "Team messaging and collaboration platform",
+      "author": "Salesforce",
+      "check_path": "%LocalAppData%\\Slack\\slack.exe",
+      "tags": ["communication", "slack", "messaging", "collaboration"]
+    },
+    {
+      "name": "Telegram Desktop",
+      "url": "https://telegram.org/dl/desktop/win64",
+      "silent_flags": "/S",
+      "category": "Communication",
+      "description": "Fast and secure messaging app",
+      "author": "Telegram FZ-LLC",
+      "check_path": "%AppData%\\Telegram Desktop\\Telegram.exe",
+      "tags": ["communication", "telegram", "messaging", "secure"]
+    },
+    {
+      "name": "Adobe Acrobat Reader",
+      "url": "https://ardownload2.adobe.com/pub/adobe/reader/win/AcrobatDC/2400320083/AcroRdrDC2400320083_en_US.exe",
+      "silent_flags": "/sPB /rs /l",
+      "category": "Office",
+      "description": "Free PDF viewer and editor from Adobe",
+      "author": "Adobe",
+      "check_path": "%ProgramFiles%\\Adobe\\Acrobat Reader DC\\Reader\\AcroRd32.exe",
+      "tags": ["office", "pdf", "adobe", "reader", "document"]
+    },
+    {
+      "name": "LibreOffice",
+      "url": "https://download.documentfoundation.org/libreoffice/stable/24.8.0/win/x86_64/LibreOffice_24.8.0_Win_x86-64.msi",
+      "silent_flags": "/quiet /qn /norestart",
+      "category": "Office",
+      "description": "Free and open-source office productivity suite",
+      "author": "The Document Foundation",
+      "check_path": "%ProgramFiles%\\LibreOffice\\program\\soffice.exe",
+      "tags": ["office", "libreoffice", "document", "spreadsheet", "presentation"]
+    },
+    {
+      "name": "OnlyOffice",
+      "url": "https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v8.1.1/DesktopEditors_x64.exe",
+      "silent_flags": "/S",
+      "category": "Office",
+      "description": "Free office suite with deep document compatibility",
+      "author": "Ascensio System SIA",
+      "check_path": "%ProgramFiles%\\ONLYOFFICE\\DesktopEditors\\DesktopEditors.exe",
+      "tags": ["office", "onlyoffice", "document", "compatible"]
+    },
+    {
+      "name": "Foxit PDF Reader",
+      "url": "https://www.foxit.com/downloads/latest.html?product=Foxit-Reader&platform=Windows",
+      "silent_flags": "/S",
+      "category": "Office",
+      "description": "Fast and feature-rich PDF reader",
+      "author": "Foxit Software",
+      "check_path": "%ProgramFiles%\\Foxit Software\\Foxit PDF Reader\\FoxitPDFReader.exe",
+      "tags": ["office", "pdf", "foxit", "reader", "document"]
+    },
+    {
+      "name": "Sumatra PDF",
+      "url": "https://www.sumatrapdfreader.org/dl/rel/SumatraPDF-3.5.2-64-install.exe",
+      "silent_flags": "/S",
+      "category": "Office",
+      "description": "Lightweight, portable PDF reader",
+      "author": "Krzysztof Kowalczyk",
+      "check_path": "%ProgramFiles%\\SumatraPDF\\SumatraPDF.exe",
+      "tags": ["office", "pdf", "sumatra", "reader", "lightweight"]
+    },
+    {
+      "name": "Malwarebytes",
+      "url": "https://downloads.malwarebytes.com/file/mb5_offline",
+      "silent_flags": "/S",
+      "category": "Security",
+      "description": "Advanced malware protection and removal tool",
+      "author": "Malwarebytes",
+      "check_path": "%ProgramFiles%\\Malwarebytes\\Anti-Malware\\mbam.exe",
+      "tags": ["security", "malware", "antivirus", "protection"]
+    },
+    {
+      "name": "Bitdefender",
+      "url": "https://download.bitdefender.com/windows/installer/en-us/bitdefender_online.exe",
+      "silent_flags": "/S",
+      "category": "Security",
+      "description": "Comprehensive cybersecurity protection suite",
+      "author": "Bitdefender",
+      "check_path": "%ProgramFiles%\\Bitdefender\\Bitdefender\\bdagent.exe",
+      "tags": ["security", "bitdefender", "antivirus", "protection"]
+    },
+    {
+      "name": "VeraCrypt",
+      "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.7/VeraCrypt_Setup_x64_1.26.7.exe",
+      "silent_flags": "/S",
+      "category": "Security",
+      "description": "Free disk encryption software for data protection",
+      "author": "IDRIX",
+      "check_path": "%ProgramFiles%\\VeraCrypt\\VeraCrypt.exe",
+      "tags": ["security", "encryption", "disk", "privacy", "cryptography"]
+    }
+  ]
+}
