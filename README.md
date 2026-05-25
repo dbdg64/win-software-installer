@@ -51,35 +51,6 @@ pyinstaller --onefile --windowed --name "WindowsSoftwareInstaller" installer_app
 
 The executable will be created in the `dist` folder.
 
-## GUI Overview
-
-```
-+----------------------------------------------------------------------------------+
-| File  Tools  Help                                                                |
-+-----------------------------------+----------------------------------------------+
-| Software List                     | Remote Connection                            |
-| [☑] Google Chrome       ● Done   | Computer:      [192.168.1.100            ]   |
-| [☑] 7-Zip               ○ Pending| Username:      [administrator             ]   |
-| [☑] VLC Media Player    ○ Pending| Password:      [••••••••                  ]   |
-| [☑] Adobe Acrobat...    ◌ Installing|                                          |
-| [☐] Microsoft Teams     ✕ Failed | Installation Timing                        |
-| [☑] Notepad++           ● Done   | Delay: [0]min [30]sec  Retry: [2]          |
-| [☑] Python 3.x          ○ Pending|                                              |
-| [☑] Git for Windows     ○ Pending| Options:                                    |
-| [☑] VS Code             ○ Pending| [☑] Skip if already installed               |
-| [☑] Zoom                ○ Pending| [☐] Send Wake-on-LAN                        |
-|                                    |                                              |
-| [▲ Up] [▼ Down] [+ Add] [− Remove]|  [======== INSTALL ========]  [■ STOP]     |
-| [↻ Reset]                         |                                              |
-|                                    | Progress: [████████░░░░░░░░] 45%             |
-|                                    | Installing: Google Chrome                   |
-+-----------------------------------+----------------------------------------------+
-| [10:30:15] [INFO] Connected to 192.168.1.100 via WinRM                         |
-| [10:30:15] [INFO] Installing Google Chrome...                                  |
-| [10:30:45] [SUCCESS] ✓ Google Chrome installed successfully                    |
-+----------------------------------------------------------------------------------+
-```
-
 ## Usage Guide
 
 ### 1. Configure Remote Connection
